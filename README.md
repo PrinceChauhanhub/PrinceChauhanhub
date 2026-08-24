@@ -49,7 +49,7 @@ fundamentals and agentic coding workflows.
 
 ## 🚀 Projects
 
-### 🔍 [AskMyPDF](PASTE_REAL_URL_HERE)
+### 🔍 [AskMyPDF](https://github.com/PrinceChauhanhub/AskMyPDF)
 > RAG pipeline over user-uploaded PDFs — chunking, embedding generation, and
 > semantic retrieval with grounded, source-backed answers.
 
@@ -57,7 +57,7 @@ fundamentals and agentic coding workflows.
 
 <br>
 
-### 📬 [AI Email Support Assistant](PASTE_REAL_URL_HERE)
+### 📬 [AI Email Support Assistant](https://github.com/PrinceChauhanhub/AI-email-assistant)
 > Sentiment-aware email triage with SLA-based escalation rules and a live
 > monitoring dashboard over real Gmail data.
 
