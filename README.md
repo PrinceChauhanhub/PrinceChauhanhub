@@ -23,8 +23,8 @@ Alongside that I build **LLM systems** — retrieval pipelines, agent workflows,
 the evaluation harnesses that tell you whether they're right, not just fluent.
 
 ```yaml
-role:      Graduate Software Developer @ TradeWindow
-domain:    customs integration · EDIFACT · IBM MQ · cross-border trade
+role:      Junior Software Developer @ TradeWindow
+domain:    customs integration · cross-border trade
 stack:     Python · FastAPI · PostgreSQL · AWS · Docker
 ai_focus:  LLM systems · RAG · agent orchestration · evals
 building:  a document compliance agent for cross-border trade
@@ -48,14 +48,6 @@ fundamentals and agentic coding workflows.
 <br>
 
 ## 🚀 Projects
-
-### 🔍 [AskMyPDF](https://github.com/PrinceChauhanhub/AskMyPDF)
-> RAG pipeline over user-uploaded PDFs — chunking, embedding generation, and
-> semantic retrieval with grounded, source-backed answers.
-
-`LangChain` &nbsp;`FAISS` &nbsp;`Gemini` &nbsp;`Streamlit`
-
-<br>
 
 ### 📬 [AI Email Support Assistant](https://github.com/PrinceChauhanhub/AI-email-assistant)
 > Sentiment-aware email triage with SLA-based escalation rules and a live
